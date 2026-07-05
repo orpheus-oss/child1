@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">슬라이딩 퍼즐</string>
+    <string name="moves">이동: %d</string>
+    <string name="best">최고: %d</string>
+    <string name="shuffle">🔀 섞기</string>
+    <string name="hint">💡 힌트</string>
+    <string name="solved_title">🎉 완성!</string>
+    <string name="play_again">다시 하기</string>
+    <string name="keep_watching">계속 보기</string>
+</resources>
